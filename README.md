@@ -95,10 +95,20 @@ Open the Vite URL printed in the terminal, usually `http://localhost:5173`. The 
 ## Demo walkthrough
 
 1. Register a local account and sign in.
+   <img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/4cd15844-114a-4532-b91a-aeb1e2051174" />
+
 2. Add several contacts with different categories, companies, and job titles.
+<img width="1916" height="962" alt="image" src="https://github.com/user-attachments/assets/378d4d7e-b3ea-43e3-8883-0bfdd56b336e" />
+
 3. Search for a name or company, filter to **Work**, and change the sort order.
+   <img width="1915" height="948" alt="image" src="https://github.com/user-attachments/assets/b7b9b9b0-78ae-4d2f-95ef-42f98692f171" />
+
 4. Mark contacts as favorites and open the Favorites view.
+   <img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/f95beb96-a42b-499b-9595-bca540dd247c" />
+
 5. Move a contact to Trash, restore it, and observe the dashboard totals update.
+<img width="1917" height="913" alt="image" src="https://github.com/user-attachments/assets/6833546d-48a9-4b8a-96db-7cc5758d983f" />
+
 
 ## API overview
 
